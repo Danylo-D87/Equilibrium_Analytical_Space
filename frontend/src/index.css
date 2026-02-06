@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dark Luxury Palette */
+  --color-background: #050505;
+  --color-surface: #0a0a0a;
+  --color-surface-hover: #121212;
+  --color-surface-highlight: #171717;
+
+  --color-border: #262626;
+  --color-border-hover: #404040;
+
+  /* Monochrome Luxury Accents */
+  --color-primary: #e5e5e5;
+  /* Off-white/Silver */
+  --color-primary-hover: #ffffff;
+  --color-primary-foreground: #000000;
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a3a3a3;
+  /* Neutral 400 */
+  --color-text-muted: #525252;
+  /* Neutral 600 */
+
+  --color-success: #1a4d2e;
+  /* Deep Emerald */
+  --color-success-bg: rgba(26, 77, 46, 0.2);
+  --color-success-fg: #4ade80;
+  /* Brighter for text */
+
+  --color-destructive: #450a0a;
+  /* Deep Red */
+  --color-destructive-bg: rgba(69, 10, 10, 0.2);
+  --color-destructive-fg: #f87171;
+  /* Brighter for text */
+
+  --color-accent: #262626;
+  /* Dark Grey Accent */
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;500;600&family=Inter:wght@300;400;500;600&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-hover);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  /* Typography Utilities */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    letter-spacing: -0.02em;
+  }
+
+  .uppercase-heading {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+  }
+}
+
+/* Hide number input spinners */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
