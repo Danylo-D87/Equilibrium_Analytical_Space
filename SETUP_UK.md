@@ -24,8 +24,8 @@
 ## 📥 Крок 1: Клонування репозиторію
 
 ```bash
-git clone https://github.com/your-username/equilibrium.git
-cd equilibrium
+git clone https://github.com/Danylo-D87/Equilibrium_Analytical_Space.git
+cd Equilibrium_Analytical_Space
 ```
 
 ---

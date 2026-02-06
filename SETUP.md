@@ -24,8 +24,8 @@ Before you begin, make sure you have the following installed:
 ## 📥 Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/equilibrium.git
-cd equilibrium
+git clone https://github.com/Danylo-D87/Equilibrium_Analytical_Space.git
+cd Equilibrium_Analytical_Space
 ```
 
 ---
